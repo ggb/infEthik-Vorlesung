@@ -1122,7 +1122,61 @@ Was sollte man sich in der Reflexion fragen?
 
 ## 07 Privatheit, Sicherheit und Transparenz
 
-Wird überarbeitet... 
+Hier kommt noch ein informativer Text hin, was in dieser Woche passiert ... 
+
+### 07-01 Privatheit als Kontrolle und ihre Grenzen
+
+<iframe title="07-01 Privatheit als Kontrolle und ihre Grenzen" width="900" height="600" frameborder="0" scrolling="auto" marginheight="0" marginwidth="0" src="https://videoportal.rz.uni-kiel.de/Mediasite/Play/3306bbb48c0f441ebd29a733172efb1f1d" allowfullscreen msallowfullscreen allow="fullscreen"></iframe>
+
+[Videolink](https://videoportal.rz.uni-kiel.de/Mediasite/Play/3306bbb48c0f441ebd29a733172efb1f1d)
+
+[Folien: Privatheit als Kontrolle und ihre Grenzen]()
+
+---
+
+
+                           {{1}}
+**Quiz**
+
+### 07-02 Transparenz und Sicherheit als Kontrollversprechen
+
+<iframe title="07-02 Transparenz und Sicherheit als Kontrollversprechen" width="900" height="600" frameborder="0" scrolling="auto" marginheight="0" marginwidth="0" src="https://videoportal.rz.uni-kiel.de/Mediasite/Play/746d0038c10d4f3897a543ce63fdba9d1d" allowfullscreen msallowfullscreen allow="fullscreen"></iframe>
+
+[Videolink](https://videoportal.rz.uni-kiel.de/Mediasite/Play/746d0038c10d4f3897a543ce63fdba9d1d)
+
+[Folien: Transparenz und Sicherheit als Kontrollversprechen]()
+
+---
+
+
+                           {{1}}
+**Quiz**
+
+### 07-03 Privatheit, Transparenz und Sicherheit: Informationsflüsse analysieren
+
+Video folgt in Kürze...
+
+[Videolink]()
+
+[Folien: Privatheit, Transparenz und Sicherheit: Informationsflüsse analysieren]()
+
+---
+
+
+                           {{1}}
+**Quiz**
+
+### Quellen und vertiefende Literatur
+
+* Ananny, Mike, und Kate Crawford. 2018. „Seeing without knowing: Limitations of the transparency ideal and its application to algorithmic accountability“. New Media & Society 20 (3): 973–89. https://doi.org/10.1177/1461444816676645.
+* Bundesverfassungsgericht. 1983. „Urteil des Ersten Senats vom 15. Dezember 1983, 1 BvR 209/83 u. a. (Volkszählungsurteil)“. BVerfGE 65, 1. https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/1983/12/rs19831215_1bvr020983.html.
+* Europäisches Parlament und Rat der Europäischen Union. 2016. „Verordnung (EU) 2016/679 (Datenschutz-Grundverordnung)“. Amtsblatt der Europäischen Union, L 119, 1–88. https://eur-lex.europa.eu/eli/reg/2016/679/oj.
+* Herkert, Joseph R. 2005. „Ways of thinking about and teaching ethical problem solving: Microethics and macroethics in engineering“. Science and Engineering Ethics 11 (3): 373–85. https://doi.org/10.1007/s11948-005-0006-3.
+* Nissenbaum, Helen. 2004. „Privacy as Contextual Integrity“. Washington Law Review 79 (1): 119–58. https://digitalcommons.law.uw.edu/wlr/vol79/iss1/10.
+* ———. 2010. Privacy in Context: Technology, Policy, and the Integrity of Social Life. Stanford: Stanford University Press. https://doi.org/10.1515/9780804772891.
+* Penney, Jonathon W. 2016. „Chilling Effects: Online Surveillance and Wikipedia Use“. Berkeley Technology Law Journal 31 (1): 117–82. https://doi.org/10.15779/Z38SS13.
+* Rössler, Beate. 2001. Der Wert des Privaten. Frankfurt am Main: Suhrkamp.
+* Solove, Daniel J. 2007. „"I’ve Got Nothing to Hide" and Other Misunderstandings of Privacy“. San Diego Law Review 44: 745. https://digital.sandiego.edu/sdlr/vol44/iss4/5.
 
 ## 08 Daten und Maschinelles Lernen
 
