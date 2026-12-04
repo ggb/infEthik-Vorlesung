@@ -1122,8 +1122,6 @@ Was sollte man sich in der Reflexion fragen?
 
 ## 07 Privatheit, Sicherheit und Transparenz
 
-## 07 Privatheit, Sicherheit und Transparenz
-
 In dieser Woche soll es um gleich drei Themen gehen, welche miteinander in Konflikt treten können, aber ebenso aufeinander beruhen. Zum einen lernen Sie den Begriff der Privatheit kennen und verstehen, warum diese von Relevanz ist. Zum anderen werden Sie Vor- und Nachteile der Transparenz thematisieren und zuletzt beschäftigen Sie sich mit der Sicherheit. Bei allen drei Begriffen wird ein Bezug zur Kontrolle hergestellt, welchen Sie bereits aus der Verantwortung kennen.
 
 Alle drei Begriffe sind *Werte* und somit können wir die auftretenden Konflikte nicht einfach lösen, wir müssen abwägen und Kompromisse finden. Der Zusammenhang zwischen den drei Begriffen wird in den Videos dieser Woche erklärt und in den Übungen weiter spezifiziert.
@@ -1145,7 +1143,7 @@ Alle drei Begriffe sind *Werte* und somit können wir die auftretenden Konflikte
 
 [Videolink](https://videoportal.rz.uni-kiel.de/Mediasite/Play/3306bbb48c0f441ebd29a733172efb1f1d)
 
-[Folien: Privatheit als Kontrolle und ihre Grenzen]()
+[Folien: Privatheit als Kontrolle und ihre Grenzen](https://cloud.rz.uni-kiel.de/index.php/s/9gHWFQGaDyJsNjC)
 
 ---
 
@@ -1187,7 +1185,7 @@ Wo liegen Grenzen der Kontrolle über die eigene Privatheit?
 
 [Videolink](https://videoportal.rz.uni-kiel.de/Mediasite/Play/746d0038c10d4f3897a543ce63fdba9d1d)
 
-[Folien: Transparenz und Sicherheit als Kontrollversprechen]()
+[Folien: Transparenz und Sicherheit als Kontrollversprechen](https://cloud.rz.uni-kiel.de/index.php/s/W5tY8jXTiQXdfLX)
 
 ---
 
@@ -1224,11 +1222,11 @@ Bürger*innen werden durch den Staat geschützt.
 
 ### 07-03 Privatheit, Transparenz und Sicherheit: Informationsflüsse analysieren
 
-Video folgt in Kürze...
+<iframe title="07-03 Privatheit, Transparenz und Sicherheit: Informationsflüsse analysieren" width="900" height="600" frameborder="0" scrolling="auto" marginheight="0" marginwidth="0" src="https://videoportal.rz.uni-kiel.de/Mediasite/Play/397c2ce194ab4226b0c5e75b588a77d31d" allowfullscreen msallowfullscreen allow="fullscreen"></iframe>
 
-[Videolink]()
+[Videolink](https://videoportal.rz.uni-kiel.de/Mediasite/Play/397c2ce194ab4226b0c5e75b588a77d31d)
 
-[Folien: Privatheit, Transparenz und Sicherheit: Informationsflüsse analysieren]()
+[Folien: Privatheit, Transparenz und Sicherheit: Informationsflüsse analysieren](https://cloud.rz.uni-kiel.de/index.php/s/DmkjBsGzXKdsyZn)
 
 ---
 
