@@ -1137,6 +1137,16 @@ Alle drei Begriffe sind *Werte* und somit können wir die auftretenden Konflikte
 * (folgt)
 * (folgt)
 
+### Vorbereitungsaufgabe
+
+Lesen Sie die folgende Fallstudie und führen Sie zur Vorbereitung auf die Übung eine Disklosive Analyse (Stakeholder- und Werteanalyse) durch:
+
+Dr. Gertrude Bing ist Professorin für Softwaretechnik und ehrenamtlich Herausgeberin einer Fachzeitschrift, die bei einem großen Wissenschaftsverlag erscheint. Für ihre Arbeit als Herausgeberin wird sie nicht bezahlt. Für jedes eingereichte Manuskript muss sie [zwei bis drei Gutachter:innen](https://de.wikipedia.org/wiki/Peer_Review) finden und das wird immer schwieriger: Viele Angefragte sagen ab oder antworten gar nicht.
+
+Der Verlag stellt deshalb ein Werkzeug namens ReviewerMatch bereit. Es durchsucht die Publikationsdatenbank des Verlags, die Millionen von Fachartikeln mit Autor:innen, Affiliationen und Kontaktadressen enthält und schlägt mithilfe von KI passende Gutachter:innen vor. Zu jedem Vorschlag zeigt ReviewerMatch Name, Institution, E-Mail-Adresse, Themenschwerpunkte und Ko-Autor:innen an, damit Interessenkonflikte erkannt werden können. Außerdem zeigt es an, wie oft die Person in der Vergangenheit Einladungen von Zeitschriften des Verlags angenommen hat.
+
+Für ein Manuskript über automatisiertes Testen wählt Gertrude Bing aus der Liste Dr. Rudolf Becker aus, einen Postdoc, der zwei Artikel zum Thema veröffentlicht hat. Sie überträgt seine Daten in das Redaktionssystem der Zeitschrift. Das System legt automatisch ein Konto für ihn an und schickt ihm eine E-Mail: „Für Sie wurde ein Konto angelegt.“ Wenige Minuten später folgt die eigentliche Anfrage, ob er das Manuskript begutachten möchte. Rudolf Becker hat aber von der Zeitschrift noch nie gehört, daher lehnt er ab. Sein Konto bleibt aber bestehen und ein halbes Jahr später erhält er eine Einladung von einer anderen Zeitschrift desselben Verlags, die über dasselbe System läuft.
+
 ### 07-01 Privatheit als Kontrolle und ihre Grenzen
 
 <iframe title="07-01 Privatheit als Kontrolle und ihre Grenzen" width="900" height="600" frameborder="0" scrolling="auto" marginheight="0" marginwidth="0" src="https://videoportal.rz.uni-kiel.de/Mediasite/Play/3306bbb48c0f441ebd29a733172efb1f1d" allowfullscreen msallowfullscreen allow="fullscreen"></iframe>
