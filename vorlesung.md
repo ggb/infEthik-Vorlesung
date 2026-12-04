@@ -1122,7 +1122,22 @@ Was sollte man sich in der Reflexion fragen?
 
 ## 07 Privatheit, Sicherheit und Transparenz
 
-Hier kommt noch ein informativer Text hin, was in dieser Woche passiert ... 
+## 07 Privatheit, Sicherheit und Transparenz
+
+In dieser Woche soll es um gleich drei Themen gehen, welche miteinander in Konflikt treten können, aber ebenso aufeinander beruhen. Zum einen lernen Sie den Begriff der Privatheit kennen und verstehen, warum diese von Relevanz ist. Zum anderen werden Sie Vor- und Nachteile der Transparenz thematisieren und zuletzt beschäftigen Sie sich mit der Sicherheit. Bei allen drei Begriffen wird ein Bezug zur Kontrolle hergestellt, welchen Sie bereits aus der Verantwortung kennen.
+
+Alle drei Begriffe sind *Werte* und somit können wir die auftretenden Konflikte nicht einfach lösen, wir müssen abwägen und Kompromisse finden. Der Zusammenhang zwischen den drei Begriffen wird in den Videos dieser Woche erklärt und in den Übungen weiter spezifiziert.
+
+**Lernziele** des Abschnitts *07 Privatheit, Transparenz und Sicherheit*:
+
+* Sie können die Begriffe *Privatheit*, *Transparenz* und *Sicherheit* definieren und voneinander abgrenzen.
+* Sie kennen die drei Dimensionen von Privatheit und können sie erklären.
+* Sie können begründen, wann die Kontrolle über Privatheit eine Grenze erreicht hat.
+* Sie kennen die Begriffe *Panoptismus*, *Machtasymmetrie* und *chilling effects* und können die Zusammenhänge erklären.
+* Sie können erklären, warum der Begriff *Transparenz* positiv und negativ verstanden werden kann.
+* Sie wissen, welche Wertekonflikte in Bezug auf *Sicherheit* entstehen können.
+* (folgt)
+* (folgt)
 
 ### 07-01 Privatheit als Kontrolle und ihre Grenzen
 
@@ -1136,7 +1151,35 @@ Hier kommt noch ein informativer Text hin, was in dieser Woche passiert ...
 
 
                            {{1}}
-**Quiz**
+**Quiz 7-1**
+
+Was hat es mit dem Panoptismus und Privatheit auf sich?
+
+  [[X]] Durch die Asymmetrie der Macht hat eine Gruppe keine/kaum Privatheit.
+  [[ ]] Privatheit ist hier nicht nötig, weil Kontrolle herrscht.
+  [[X]] Durch zu wenig Privatheit passen die Menschen ihr Verhalten an (chilling effect).
+  [[X]] Wenn die Kontrolle zu groß wird, kann ich nicht länger autonom handeln.
+
+Welche Dimension von Privatheit ist hier gesucht?
+
+Meine Smarthome Kameras erkennen, wenn ich einen Raum betrete.
+
+  [[lokal]]
+
+Ein großes Unternehmen kauft meine Nutzer*innendaten von verschiedenen Plattformen.
+
+  [[informationell]]
+
+Ich wollte in einem neuen online Shop bestellen. Der Newsletter bringt mir 10% auf meinen ersten Einkauf.
+
+  [[dezisional]]
+
+Wo liegen Grenzen der Kontrolle über die eigene Privatheit?
+
+  [[ ]] Meine Tastatur vervollständigt meinen Namen im Adressfeld von selbst.
+  [[X]] Einzeldaten werden gesammelt und zeigen Muster auf.
+  [[X]] Menschen, die meine Daten haben, haben auch Kontrolle darüber.
+  [[ ]] Ich habe immer die Möglichkeit, Cookies abzulehnen.
 
 ### 07-02 Transparenz und Sicherheit als Kontrollversprechen
 
@@ -1150,7 +1193,34 @@ Hier kommt noch ein informativer Text hin, was in dieser Woche passiert ...
 
 
                            {{1}}
-**Quiz**
+**Quiz 7-2**
+
+Wie hängen Transparenz, Sicherheit und Privatheit zusammen?
+
+  [[X]] Die Privatsphäre soll vor Transparenz geschützt werden, darüber soll es keine Kontrolle geben.
+  [[ ]] Für öffentliche Sicherheit ist Privatheit unerlässlich.
+  [[X]] Unternehmen und Behörten sollen durchschaubar sein.
+  
+Was gibt es bei Transparenz zu beachten?
+
+  [[ ]] Nicht alles offen zu legen kann als Waffe genutzt werden, ohne dass es Leuten auffällt, weil sie von den wenigen Informationen schon überfordert sind.
+  [[X]] Sehen wird höher gewertet, als das System auch wirklich zu verstehen.
+  [[X]] Ein Maß an Transparenz ist notwendig, um ein System zu verstehen, zu kontrollieren und somit Verantwortung dafür zu übernehmen.
+
+Welche Art der Sicherheit ist gesucht? (deutsch)
+
+Systeme müssen nach außen geschützt werden.
+
+  [[Angriffssicherheit]]
+
+Tests sorgen dafür, dass das System niemandem schadet.
+
+  [[Betriebssicherheit]]
+
+Bürger*innen werden durch den Staat geschützt.
+
+  [[öffentliche Sicherheit]]
+
 
 ### 07-03 Privatheit, Transparenz und Sicherheit: Informationsflüsse analysieren
 
